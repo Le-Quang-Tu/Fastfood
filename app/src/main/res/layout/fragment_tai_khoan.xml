@@ -19,7 +19,7 @@
             android:textSize="20sp"
             android:textStyle="bold"
             android:fontFamily="sans-serif-condensed"
-            android:text="Nhóm 01 - Trường ĐH Công Nghiệp Hà Nội"
+            android:text="Nhóm 08 - Trường ĐH Công Nghiệp Hà Nội"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"/>
     </LinearLayout>
@@ -107,7 +107,7 @@
                     android:id="@+id/txtNhanVienMain"
                     android:textColor="@color/nav_selected"
                     android:textSize="17dp"
-                    android:text="Ngô Khắc Tài"
+                    android:text="Lê Quang Tú"
                     android:layout_width="200dp"
                     android:layout_height="wrap_content"/>
             </LinearLayout>
